@@ -1,0 +1,8 @@
+[client]
+# Show only a generic message in the browser if the app crashes; details go
+# to the server log. Keeps internals out of the page.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

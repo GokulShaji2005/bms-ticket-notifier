@@ -9,3 +9,11 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Streamlit secrets (GitHub token for the control panel) — never commit
+.streamlit/secrets.toml
+secrets.toml
+
+# Test / tool caches and the checker's temp file
+.pytest_cache/
+bms_state.json.tmp

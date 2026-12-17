@@ -1,0 +1,5 @@
+# Dependencies for the Streamlit control panel on Streamlit Community Cloud.
+# Streamlit Cloud uses this file (it is next to the entry point ui/app.py)
+# instead of the root uv.lock, which is meant for the GitHub Actions checker.
+streamlit==1.68.0
+requests==2.32.5

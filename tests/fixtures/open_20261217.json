@@ -1,0 +1,876 @@
+{
+ "data": {
+  "header": {
+   "title": {
+    "styleId": "header-title-v2",
+    "text": "Hail Mary"
+   },
+   "startActions": [
+    {
+     "iconUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/left-chevron.png",
+     "cta": {
+      "type": "closeScreen",
+      "analytics": {
+       "event_action": "back",
+       "event_name": "showtime_actions",
+       "event_type": "click"
+      }
+     }
+    }
+   ],
+   "endActions": [
+    {
+     "iconUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/search.png",
+     "cta": {
+      "type": "searchView",
+      "analytics": {
+       "event_action": "search",
+       "event_name": "showtime_actions",
+       "event_type": "click"
+      }
+     }
+    },
+    {
+     "iconUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/filter.png",
+     "cta": {
+      "type": "bottomsheet",
+      "id": "filter",
+      "analytics": {
+       "event_action": "filter_icon",
+       "event_name": "showtime_actions",
+       "event_type": "click"
+      }
+     }
+    }
+   ],
+   "backgroundColor": "#FFFFFF",
+   "searchBackgroundColor": "#FFFFFF",
+   "searchForegroundColor": "#000000"
+  },
+  "topStickyWidgets": [
+   {
+    "type": "horizontal-block-list",
+    "data": [
+     {
+      "type": "vertical-text-list",
+      "id": "20261217",
+      "styleId": "date-selected",
+      "data": [
+       {
+        "text": "THU",
+        "styleId": "weekday-title-selected"
+       },
+       {
+        "text": "17",
+        "styleId": "date-title-selected"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-selected"
+       }
+      ],
+      "cta": {
+       "type": "dateSelector",
+       "analytics": {
+        "event_action": "date",
+        "event_name": "showtime_actions",
+        "event_type": "click",
+        "label": "2026-12-17"
+       },
+       "additionalData": {
+        "dateCode": "20261217"
+       }
+      }
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261218",
+      "styleId": "date-default",
+      "data": [
+       {
+        "text": "FRI",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "18",
+        "styleId": "date-title"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle"
+       }
+      ],
+      "cta": {
+       "type": "dateSelector",
+       "analytics": {
+        "event_action": "date",
+        "event_name": "showtime_actions",
+        "event_type": "click",
+        "label": "2026-12-18"
+       },
+       "additionalData": {
+        "dateCode": "20261218"
+       }
+      }
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261219",
+      "styleId": "date-disabled",
+      "data": [
+       {
+        "text": "SAT",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "19",
+        "styleId": "date-title-disabled"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-disabled"
+       }
+      ]
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261220",
+      "styleId": "date-disabled",
+      "data": [
+       {
+        "text": "SUN",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "20",
+        "styleId": "date-title-disabled"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-disabled"
+       }
+      ]
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261221",
+      "styleId": "date-disabled",
+      "data": [
+       {
+        "text": "MON",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "21",
+        "styleId": "date-title-disabled"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-disabled"
+       }
+      ]
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261222",
+      "styleId": "date-disabled",
+      "data": [
+       {
+        "text": "TUE",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "22",
+        "styleId": "date-title-disabled"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-disabled"
+       }
+      ]
+     },
+     {
+      "type": "vertical-text-list",
+      "id": "20261223",
+      "styleId": "date-disabled",
+      "data": [
+       {
+        "text": "WED",
+        "styleId": "weekday-title"
+       },
+       {
+        "text": "23",
+        "styleId": "date-title-disabled"
+       },
+       {
+        "text": "DEC",
+        "styleId": "date-subtitle-disabled"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "horizontal-text-list",
+    "data": [
+     {
+      "styleId": "format-style",
+      "leftText": {
+       "data": [
+        {
+         "components": [
+          {
+           "uuid": "format-left-title-1",
+           "type": "text",
+           "styleId": "format-left-title",
+           "text": "Malayalam  •  2D"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "type": "horizontal-pill-list",
+    "id": "filter-list",
+    "stickyWidget": {
+     "type": "vertical-text-list",
+     "styleId": "sortby-pill",
+     "iconUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/down-chevron.png",
+     "data": [
+      {
+       "text": "Sort by",
+       "styleId": "sticky-pill-sortby"
+      }
+     ],
+     "cta": {
+      "type": "bottomsheet",
+      "id": "sortBy",
+      "analytics": {
+       "category": "sort",
+       "event_action": "quick_filter",
+       "event_name": "showtime_actions",
+       "event_type": "click"
+      }
+     },
+     "startIcon": {
+      "url": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/sortbyStarticon.png"
+     }
+    },
+    "data": [
+     {
+      "type": "chip",
+      "title": "Cancellable",
+      "cta": {
+       "type": "filter",
+       "id": "cancellation",
+       "analytics": {
+        "category": "cancel",
+        "event_action": "quick_filter",
+        "event_name": "showtime_actions",
+        "event_type": "click",
+        "label": "Cancellable"
+       },
+       "additionalData": {
+        "filterID": "cancellation",
+        "filterLevel": "parent",
+        "categoryId": "cancellation",
+        "selectionRank": 1
+       }
+      }
+     },
+     {
+      "type": "chip",
+      "title": "₹0 - ₹200",
+      "cta": {
+       "type": "filter",
+       "analytics": {
+        "category": "price",
+        "event_action": "quick_filter",
+        "event_name": "showtime_actions",
+        "event_type": "click",
+        "label": "0-200"
+       },
+       "additionalData": {
+        "filterID": "pf2",
+        "filterLevel": "both",
+        "categoryId": "price"
+       }
+      }
+     },
+     {
+      "type": "chip",
+      "title": "Clear filters",
+      "styleId": "pill-highlighted",
+      "cta": {
+       "type": "clearFilter",
+       "analytics": {
+        "category": "reset",
+        "event_action": "quick_filter",
+        "event_name": "showtime_actions",
+        "event_type": "click"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "showtimeWidgets": [
+   {
+    "type": "groupList",
+    "id": "List_1",
+    "data": [
+     {
+      "type": "venueGroup",
+      "id": "Venue_GROUP_1",
+      "data": [
+       {
+        "type": "venue-card",
+        "additionalData": {
+         "venueCode": "ASCT",
+         "seatLegendIds": [
+          "1",
+          "88",
+          "2"
+         ],
+         "favouriteActionState": "unfavourite",
+         "venueName": "Aashirvad Cineplexx: Thodupuzha",
+         "isFnBAvailable": true,
+         "isMTicketAvailable": true
+        },
+        "filters": [
+         "cancellation",
+         "pf2",
+         "tf1",
+         "tf2",
+         "tf4"
+        ],
+        "sortInfo": {
+         "distance": {
+          "value": 4900000,
+          "enabled": true
+         },
+         "popularityRank": {
+          "value": 1,
+          "enabled": true
+         }
+        },
+        "header": {
+         "data": {
+          "styleId": "header-container-style",
+          "components": [
+           {
+            "type": "image",
+            "data": {
+             "url": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/cinema-icon/aashirvad-cinemas.png",
+             "styleId": "cinema-icon",
+             "cta": {
+              "type": "redirection",
+              "id": "venueLink",
+              "analytics": {
+               "event_action": "venue_info",
+               "event_name": "showtime_actions",
+               "event_type": "click"
+              },
+              "additionalData": {
+               "venueCode": "ASCT",
+               "venueName": "Aashirvad Cineplexx: Thodupuzha",
+               "redirectionUrl": "https://in.bookmyshow.com/cinemas/thodupuzha/aashirvad-cineplexx-thodupuzha/buytickets/ASCT/20261217"
+              }
+             },
+             "elementType": "a",
+             "elementAttributes": {
+              "alt": "Aashirvad Cineplexx: Thodupuzha",
+              "href": "https://in.bookmyshow.com/cinemas/thodupuzha/aashirvad-cineplexx-thodupuzha/buytickets/ASCT/20261217"
+             }
+            }
+           },
+           {
+            "styleId": "header-title-container",
+            "type": "text",
+            "data": {
+             "data": [
+              {
+               "components": [
+                {
+                 "text": "Aashirvad Cineplexx: Thodupuzha",
+                 "styleId": "header-subtitle",
+                 "type": "text"
+                },
+                {
+                 "styleId": "cinema-info-image-v2",
+                 "imageUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/common/infoV2.png",
+                 "type": "image"
+                }
+               ],
+               "cta": {
+                "type": "bottomsheet",
+                "id": "venueInfo",
+                "analytics": {
+                 "event_action": "venue_info",
+                 "event_name": "showtime_actions",
+                 "event_type": "click"
+                },
+                "additionalData": {
+                 "venueCode": "ASCT",
+                 "venueName": "Aashirvad Cineplexx: Thodupuzha"
+                }
+               }
+              }
+             ]
+            }
+           },
+           {
+            "styleId": "favourite-icon",
+            "type": "action",
+            "data": {
+             "id": "actionStates",
+             "cta": {
+              "type": "venueFavourite",
+              "analytics": {
+               "event_name": "favourite_venue_selected",
+               "event_type": "click",
+               "venue_code": "ASCT"
+              }
+             }
+            }
+           }
+          ]
+         }
+        },
+        "infoList": [
+         {
+          "label": "Cancellation available",
+          "textColor": "#666666"
+         }
+        ],
+        "showtimes": [
+         {
+          "title": "11:15 AM",
+          "screenAttr": "2K DOLBY 7.1",
+          "styleId": "green-pill-with-border",
+          "cta": {
+           "type": "showTimeRedirect",
+           "analytics": {
+            "company_code": "AASD",
+            "event_name": "showtime_selected",
+            "event_type": "click",
+            "format": "2K DOLBY 7.1",
+            "show_session_id": "12311",
+            "show_time": "11:15",
+            "type": "actual_icon"
+           },
+           "additionalData": {
+            "showCutOffBottomSheet": false,
+            "cta": {
+             "type": "bottomsheet",
+             "id": "cutOffBottomSheet"
+            }
+           }
+          },
+          "additionalData": {
+           "sessionId": "12311",
+           "availStatus": "3",
+           "cutOffDateTime": "202612171115",
+           "cutOffDateTimeEpoch": "1797486300",
+           "showDateCode": "20261217",
+           "showDateTime": "202612171115",
+           "showTimeCode": "1115",
+           "showTime": "11:15 AM",
+           "categories": [
+            {
+             "priceCode": "0003",
+             "additionalData": "0",
+             "curPrice": "185.00",
+             "areaCatCode": "0000000002",
+             "availStatus": "3",
+             "seatLayout": true,
+             "priceDesc": "GOLD",
+             "categoryRange": "1|2|3|4|5|6|7"
+            },
+            {
+             "priceCode": "0004",
+             "additionalData": "0",
+             "curPrice": "155.00",
+             "areaCatCode": "0000000003",
+             "availStatus": "3",
+             "seatLayout": true,
+             "priceDesc": "SILVER",
+             "categoryRange": "1|2|3|4|5|6|7|8|9|10"
+            }
+           ],
+           "categoryRange": "1|2|3|4|5|6|7|8|9|10",
+           "attributes": "2K DOLBY 7.1"
+          },
+          "filters": [
+           "pf2",
+           "tf1"
+          ],
+          "customGestureCTA": {
+           "gestureType": "doubleTap",
+           "type": "bottomsheet",
+           "additionalData": {
+            "bottomSheetData": {
+             "backgroundColor": "#ffffff",
+             "handleColor": "#000000",
+             "widgets": [
+              {
+               "type": "header-text-list",
+               "backgroundColor": "#EBF0FF",
+               "data": [
+                {
+                 "components": [
+                  {
+                   "type": "text",
+                   "styleId": "title",
+                   "text": "Malayalam · 2D | 2K DOLBY 7.1"
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "type": "vertical-text-list",
+               "data": [
+                {
+                 "text": "Seat category and price",
+                 "styleId": "info-header"
+                }
+               ]
+              },
+              {
+               "type": "info-row-list",
+               "data": [
+                {
+                 "title": {
+                  "text": "GOLD",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "AVAILABLE",
+                  "styleId": "category-gesture-green-pill"
+                 },
+                 "description": {
+                  "text": "₹ 185.00",
+                  "styleId": "price-bold"
+                 }
+                },
+                {
+                 "title": {
+                  "text": "SILVER",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "AVAILABLE",
+                  "styleId": "category-gesture-green-pill"
+                 },
+                 "description": {
+                  "text": "₹ 155.00",
+                  "styleId": "price-bold"
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           },
+           "analytics": {
+            "event_action": "showinfo_modal_viewed",
+            "event_name": "showtime_actions",
+            "event_type": "click"
+           }
+          }
+         },
+         {
+          "title": "02:15 PM",
+          "screenAttr": "2K DOLBY 7.1",
+          "styleId": "green-pill-with-border",
+          "cta": {
+           "type": "showTimeRedirect",
+           "analytics": {
+            "company_code": "AASD",
+            "event_name": "showtime_selected",
+            "event_type": "click",
+            "format": "2K DOLBY 7.1",
+            "show_session_id": "12312",
+            "show_time": "14:15",
+            "type": "actual_icon"
+           },
+           "additionalData": {
+            "showCutOffBottomSheet": false,
+            "cta": {
+             "type": "bottomsheet",
+             "id": "cutOffBottomSheet"
+            }
+           }
+          },
+          "additionalData": {
+           "sessionId": "12312",
+           "availStatus": "3",
+           "cutOffDateTime": "202612171415",
+           "cutOffDateTimeEpoch": "1797497100",
+           "showDateCode": "20261217",
+           "showDateTime": "202612171415",
+           "showTimeCode": "1415",
+           "showTime": "02:15 PM",
+           "categories": [
+            {
+             "priceCode": "0003",
+             "additionalData": "0",
+             "curPrice": "185.00",
+             "areaCatCode": "0000000002",
+             "availStatus": "3",
+             "seatLayout": true,
+             "priceDesc": "GOLD",
+             "categoryRange": "1|2|3|4|5|6|7|8|9"
+            },
+            {
+             "priceCode": "0004",
+             "additionalData": "0",
+             "curPrice": "155.00",
+             "areaCatCode": "0000000003",
+             "availStatus": "3",
+             "seatLayout": true,
+             "priceDesc": "SILVER",
+             "categoryRange": "1|2|3|4|5|6|7|8|9|10"
+            }
+           ],
+           "categoryRange": "1|2|3|4|5|6|7|8|9|10",
+           "attributes": "2K DOLBY 7.1"
+          },
+          "filters": [
+           "pf2",
+           "tf2"
+          ],
+          "customGestureCTA": {
+           "gestureType": "doubleTap",
+           "type": "bottomsheet",
+           "additionalData": {
+            "bottomSheetData": {
+             "backgroundColor": "#ffffff",
+             "handleColor": "#000000",
+             "widgets": [
+              {
+               "type": "header-text-list",
+               "backgroundColor": "#EBF0FF",
+               "data": [
+                {
+                 "components": [
+                  {
+                   "type": "text",
+                   "styleId": "title",
+                   "text": "Malayalam · 2D | 2K DOLBY 7.1"
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "type": "vertical-text-list",
+               "data": [
+                {
+                 "text": "Seat category and price",
+                 "styleId": "info-header"
+                }
+               ]
+              },
+              {
+               "type": "info-row-list",
+               "data": [
+                {
+                 "title": {
+                  "text": "GOLD",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "AVAILABLE",
+                  "styleId": "category-gesture-green-pill"
+                 },
+                 "description": {
+                  "text": "₹ 185.00",
+                  "styleId": "price-bold"
+                 }
+                },
+                {
+                 "title": {
+                  "text": "SILVER",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "AVAILABLE",
+                  "styleId": "category-gesture-green-pill"
+                 },
+                 "description": {
+                  "text": "₹ 155.00",
+                  "styleId": "price-bold"
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           },
+           "analytics": {
+            "event_action": "showinfo_modal_viewed",
+            "event_name": "showtime_actions",
+            "event_type": "click"
+           }
+          }
+         },
+         {
+          "title": "09:30 PM",
+          "screenAttr": "2K DOLBY 7.1",
+          "styleId": "green-pill-with-border",
+          "cta": {
+           "type": "showTimeRedirect",
+           "analytics": {
+            "company_code": "AASD",
+            "event_name": "showtime_selected",
+            "event_type": "click",
+            "format": "2K DOLBY 7.1",
+            "show_session_id": "12313",
+            "show_time": "21:30",
+            "type": "actual_icon"
+           },
+           "additionalData": {
+            "showCutOffBottomSheet": false,
+            "cta": {
+             "type": "bottomsheet",
+             "id": "cutOffBottomSheet"
+            }
+           }
+          },
+          "additionalData": {
+           "sessionId": "12313",
+           "availStatus": "3",
+           "cutOffDateTime": "202612172130",
+           "cutOffDateTimeEpoch": "1797523200",
+           "showDateCode": "20261217",
+           "showDateTime": "202612172130",
+           "showTimeCode": "2130",
+           "showTime": "09:30 PM",
+           "categories": [
+            {
+             "priceCode": "0003",
+             "additionalData": "0",
+             "curPrice": "185.00",
+             "areaCatCode": "0000000002",
+             "availStatus": "1",
+             "seatLayout": true,
+             "priceDesc": "GOLD",
+             "categoryRange": "1|2"
+            },
+            {
+             "priceCode": "0004",
+             "additionalData": "0",
+             "curPrice": "155.00",
+             "areaCatCode": "0000000003",
+             "availStatus": "3",
+             "seatLayout": true,
+             "priceDesc": "SILVER",
+             "categoryRange": "1|2|3|4|5|6|7|8|9|10"
+            }
+           ],
+           "categoryRange": "1|2|3|4|5|6|7|8|9|10",
+           "attributes": "2K DOLBY 7.1"
+          },
+          "filters": [
+           "pf2",
+           "tf4"
+          ],
+          "customGestureCTA": {
+           "gestureType": "doubleTap",
+           "type": "bottomsheet",
+           "additionalData": {
+            "bottomSheetData": {
+             "backgroundColor": "#ffffff",
+             "handleColor": "#000000",
+             "widgets": [
+              {
+               "type": "header-text-list",
+               "backgroundColor": "#EBF0FF",
+               "data": [
+                {
+                 "components": [
+                  {
+                   "type": "text",
+                   "styleId": "title",
+                   "text": "Malayalam · 2D | 2K DOLBY 7.1"
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "type": "vertical-text-list",
+               "data": [
+                {
+                 "text": "Seat category and price",
+                 "styleId": "info-header"
+                }
+               ]
+              },
+              {
+               "type": "info-row-list",
+               "data": [
+                {
+                 "title": {
+                  "text": "GOLD",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "ALMOST FULL",
+                  "styleId": "category-gesture-orange-pill"
+                 },
+                 "description": {
+                  "text": "₹ 185.00",
+                  "styleId": "price-bold"
+                 }
+                },
+                {
+                 "title": {
+                  "text": "SILVER",
+                  "styleId": "category-bold"
+                 },
+                 "subtitle": {
+                  "text": "AVAILABLE",
+                  "styleId": "category-gesture-green-pill"
+                 },
+                 "description": {
+                  "text": "₹ 155.00",
+                  "styleId": "price-bold"
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           },
+           "analytics": {
+            "event_action": "showinfo_modal_viewed",
+            "event_name": "showtime_actions",
+            "event_type": "click"
+           }
+          }
+         }
+        ],
+        "analytics": {
+         "display_position": "1",
+         "event_name": "showtime_card_viewed",
+         "event_type": "impression",
+         "is_favourite": "false",
+         "venue_code": "ASCT"
+        },
+        "styleId": "venue-card-style",
+        "id": "ASCT"
+       }
+      ],
+      "styleId": "group-list-container-style"
+     }
+    ]
+   }
+  ]
+ }
+}

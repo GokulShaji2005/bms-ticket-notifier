@@ -1,0 +1,22 @@
+{
+ "data": {
+  "additionalData": {},
+  "addOnWidgets": {}
+ },
+ "metadata": {
+  "error": {
+   "title": "Uh-oh! We couldn't find anything.",
+   "message": "There are no shows available in this region.",
+   "errorCode": "1a.1b.2001",
+   "imageUrl": "https://assets-in.bmscdn.com/moviesmaster/movies-showtimes/v4/errors/no-showtimes-found-eventcode.png",
+   "action": {
+    "label": "Change Location",
+    "backgroundColor": "#EB4E62",
+    "textColor": "#FFFFFF",
+    "cta": {
+     "type": "changeLocation"
+    }
+   }
+  }
+ }
+}

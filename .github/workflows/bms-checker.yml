@@ -1,44 +1,80 @@
-name: BMS Ticket Checker
+name: BMS Ticket Checker (Aashirvad Cineplexx, Thodupuzha)
 
 on:
   schedule:
-    # Every 30 minutes
+    # Every 30 minutes. GitHub runs scheduled jobs on a best-effort basis,
+    # so expect delays of several minutes or more at busy times.
     - cron: '*/30 * * * *'
-  workflow_dispatch:  # Manual trigger button
+  workflow_dispatch:  # "Run workflow" button, also used by the control panel
+
+# No permissions by default; the job below asks only for what it needs.
+permissions: {}
+
+# Never run two checks at once (they would race on bms_state.json).
+concurrency:
+  group: bms-checker
+  cancel-in-progress: false
 
 jobs:
   check-tickets:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     permissions:
-      contents: write
+      contents: write  # commit bms_state.json
+      actions: write   # turn this workflow off when no dates are left
 
     steps:
+      # Third-party actions are pinned to full commit SHAs so a moved tag
+      # cannot change the code that runs with this job's token and secrets.
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          # Keep the token out of .git/config while dependencies and the
+          # checker run. It is supplied only to the last two steps.
+          persist-credentials: false
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v7
+        uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
         with:
           python-version: '3.14'
 
+      # --no-dev: test tools and Streamlit are never installed in this job.
       - name: Install dependencies
-        run: uv sync --frozen
+        run: uv sync --frozen --no-dev
 
+      # A non-zero exit (fetch failure, bad config, email failure) fails the
+      # run, skips the steps below, and GitHub notifies you of the failure.
       - name: Run checker
+        id: check
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_TO_EMAIL: ${{ secrets.RESEND_TO_EMAIL }}
           RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
           BMS_URL: ${{ vars.BMS_URL }}
           BMS_DATES: ${{ vars.BMS_DATES }}
-          BMS_THEATRE: ${{ vars.BMS_THEATRE }}
           BMS_TIME: ${{ vars.BMS_TIME }}
-        run: uv run main.py
+        run: uv run --frozen --no-dev main.py
 
       - name: Commit updated state
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add bms_state.json
-          git diff --cached --quiet || (git commit -m "chore: update bms_state.json [skip ci]" && git push)
+          if git diff --cached --quiet; then
+            echo "State unchanged."
+            exit 0
+          fi
+          git commit -m "chore: update bms_state.json [skip ci]"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      # The checker writes stop=true when every watched date has passed or
+      # none are selected. Turning the workflow off stops empty runs.
+      - name: Stop when nothing is left to watch
+        if: steps.check.outputs.stop == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow disable bms-checker.yml --repo "${GITHUB_REPOSITORY}"
